@@ -1,0 +1,65 @@
+# Dependências
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Ambientes virtuais
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Dados sensíveis
+data/chroma_db/ (serão armazenados localmente, não em git)
+.openai_api_key
+
+# Build
+dist/
+build/
+
+# ChromaDB (persistência local)
+data/chroma_db/
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
